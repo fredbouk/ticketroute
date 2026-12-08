@@ -5,14 +5,6 @@
 TicketRoute helps IT service desks identify the right support team for an incident.
 It combines historical incident evidence with AI reasoning to support faster, more consistent triage.
 
-## Live application
-
-**[Open TicketRoute](https://ca-ticketroute.nicedesert-9599d184.swedencentral.azurecontainerapps.io/)**
-
-Hosted on **Azure Container Apps**, with **Microsoft Foundry GPT-4.1 mini RAG enabled**
-and local routing available as a fallback.
-Try an example incident or paste fictional incident text, then select **Find assignment group**.
-
 ## Overview
 
 In complex IT environments, identifying the right support team is not always straightforward. Service ownership knowledge is often scattered across documentation, personal notes, and the experience of individual technicians. Staff turnover and changing responsibilities make this knowledge difficult to maintain, leading to incorrect assignments, repeated transfers, duplicated triage, and delayed resolution.
@@ -151,7 +143,13 @@ The next step would be to evaluate it using anonymized historical ServiceNow inc
 
 A future ServiceNow integration could bring these recommendations directly into the incident workflow.
 
+## Deployment status
+
+TicketRoute has been deployed to **Azure Container Apps**, with **Microsoft Foundry GPT-4.1 mini** providing RAG and **GitHub Actions** automating testing and deployment.
+
+The public deployment is currently offline as my personal Azure subscription is inactive. The application can be run locally using Python or Docker, without an Azure subscription.
+
 ## Data and privacy
 
-TicketRoute uses synthetic incident data for development and evaluation. The public application is intended for fictional incident descriptions, not confidential operational information.
+TicketRoute uses synthetic incident data for development and evaluation. The application is intended for fictional incident descriptions, not confidential operational information.
 AI requests send submitted text and retrieved historical context to Microsoft Foundry.
